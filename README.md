@@ -1,0 +1,1 @@
+# Diabetes-pridiction-from-tongue-image
